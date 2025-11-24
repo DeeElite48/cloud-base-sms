@@ -1,0 +1,40 @@
+[12-Nov-2025 16:31:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'admin' for key 'username' in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php:135
+Stack trace:
+#0 /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php(135): mysqli_stmt_execute()
+#1 {main}
+  thrown in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php on line 135
+[12-Nov-2025 16:32:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'admin' for key 'username' in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php:135
+Stack trace:
+#0 /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php(135): mysqli_stmt_execute()
+#1 {main}
+  thrown in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php on line 135
+[12-Nov-2025 16:32:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'admin' for key 'username' in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php:135
+Stack trace:
+#0 /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php(135): mysqli_stmt_execute()
+#1 {main}
+  thrown in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php on line 135
+[14-Nov-2025 05:54:43 UTC] PHP Parse error:  syntax error, unexpected variable "$result" in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_class.php on line 23
+[14-Nov-2025 05:54:51 UTC] PHP Parse error:  syntax error, unexpected variable "$result" in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_class.php on line 23
+[14-Nov-2025 05:54:57 UTC] PHP Parse error:  syntax error, unexpected variable "$result" in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_class.php on line 23
+[14-Nov-2025 05:55:11 UTC] PHP Parse error:  syntax error, unexpected variable "$result" in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_class.php on line 23
+[14-Nov-2025 05:55:42 UTC] PHP Parse error:  syntax error, unexpected variable "$result" in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_class.php on line 23
+[14-Nov-2025 06:08:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'falmata' for key 'username' in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php:140
+Stack trace:
+#0 /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php(140): mysqli_stmt_execute()
+#1 {main}
+  thrown in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php on line 140
+[14-Nov-2025 06:13:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'falmata' for key 'username' in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php:140
+Stack trace:
+#0 /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php(140): mysqli_stmt_execute()
+#1 {main}
+  thrown in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php on line 140
+[14-Nov-2025 06:23:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'falmata' for key 'username' in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php:140
+Stack trace:
+#0 /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php(140): mysqli_stmt_execute()
+#1 {main}
+  thrown in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php on line 140
+[14-Nov-2025 06:26:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'falmata' for key 'username' in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php:144
+Stack trace:
+#0 /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php(144): mysqli_stmt_execute()
+#1 {main}
+  thrown in /home/tbdekowa/public_html/cloud_base_sms/server/php/modify_student.php on line 144

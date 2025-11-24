@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Report Card</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      margin: 40px;
+      color: #000;
+    }
+
+    .report-card {
+      border: 1px solid #000;
+      padding: 20px;
+      width: 700px;
+      margin: 0 auto;
+      background: #fff;
+    }
+
+    .school-header {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .school-header h2 {
+      margin: 0;
+      font-size: 20px;
+      text-transform: uppercase;
+    }
+
+    .school-header p {
+      margin: 2px 0;
+      font-size: 14px;
+    }
+
+    .student-info {
+      border: 1px solid #000;
+      padding: 10px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .student-info div {
+      margin-bottom: 5px;
+    }
+
+    .student-info span {
+      display: inline-block;
+      width: 150px;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      text-align: center;
+      padding: 6px;
+      font-size: 14px;
+    }
+
+    th {
+      background-color: #f5f5f5;
+    }
+
+    .analysis {
+      border: 1px solid #000;
+      padding: 10px;
+      font-size: 14px;
+    }
+
+    .analysis-title {
+      font-weight: bold;
+      margin-bottom: 8px;
+      text-decoration: underline;
+    }
+
+    .analysis div {
+      margin-bottom: 5px;
+    }
+
+    .analysis span {
+      display: inline-block;
+      width: 120px;
+      font-weight: bold;
+    }
+
+    @media print {
+      body {
+        margin: 0;
+      }
+      .report-card {
+        border: none;
+        box-shadow: none;
+        width: 100%;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="report-card">
+    <div class="school-header">
+      <h2>Golden Brown Academy</h2>
+      <p>Along G.P. Mung Private Rd</p>
+    </div>
+
+    <div class="student-info">
+      <div><span>Name:</span> ____________________________</div>
+      <div><span>Class:</span> ____________________________</div>
+      <div><span>Term:</span> ____________________________</div>
+      <div><span>Number in Class:</span> ____________________________</div>
+    </div>
+
+    <h3 style="text-align:center; margin-bottom:10px; text-decoration:underline;">Student Performance</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>1st CA</th>
+          <th>2nd CA</th>
+          <th>3rd CA</th>
+          <th>Exam</th>
+          <th>Total</th>
+          <th>Grade</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1.</td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td>2.</td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td>3.</td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td>4.</td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td>5.</td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="analysis">
+      <div class="analysis-title">Analysis of Result</div>
+      <div><span>Total Score:</span> ____________________________</div>
+      <div><span>Average:</span> ____________________________</div>
+      <div><span>Grade:</span> ____________________________</div>
+    </div>
+  </div>
+
+</body>
+</html>
